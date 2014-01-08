@@ -1,0 +1,4 @@
+==Contact==
+
+If you want contact with the other developers, join IRC: #freegish-dev on FreeNode.
+You can also use [http://webchat.freenode.net?channels=freegish-dev this web-based IRC client].
