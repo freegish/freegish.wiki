@@ -86,7 +86,7 @@ h3. Tiles
 Left click = place current tile
 Right click = delete selected tile
 
-G = Go to tile 0 (?)
+G = Select tile under cursor
 
 Q, Z = Cycle through available tiles
 Shift + Q, Z = Jump through available tiles by 10
